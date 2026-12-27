@@ -4,7 +4,7 @@
   "name": "bugbuddy-rage-room",
   "displayName": "BugBuddy: Rage Room",
   "description": "A mischievous, sarcastic 3D jelly ragdoll game living inside VS Code.",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "publisher": "sakshidb",
   "repository": {
     "type": "git",
@@ -38,7 +38,7 @@
     "build": "node esbuild.config.mjs",
     "watch": "node esbuild.config.mjs --watch",
     "typecheck": "tsc --noEmit",
-    "package": "vsce package"
+    "package": "vsce package --readme-path README.marketplace.md"
   },
   "devDependencies": {
     "@types/node": "^22.0.0",

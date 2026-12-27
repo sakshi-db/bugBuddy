@@ -5,3 +5,4 @@ tsconfig.json
 esbuild.config.mjs
 .gitignore
 **/*.map
+README.md
