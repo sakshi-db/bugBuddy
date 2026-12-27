@@ -1,0 +1,55 @@
+{
+  "license": "MIT",
+  "icon": "media/bugbuddy-icon.png",
+  "name": "bugbuddy-rage-room",
+  "displayName": "BugBuddy: Rage Room",
+  "description": "A mischievous, sarcastic 3D jelly ragdoll game living inside VS Code.",
+  "version": "0.2.0",
+  "publisher": "sakshidb",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sakshi-db/bugBuddy.git"
+  },
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onCommand:bugbuddy.open",
+    "onCommand:bugbuddy.reset"
+  ],
+  "main": "./dist/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "bugbuddy.open",
+        "title": "BugBuddy: Open Game"
+      },
+      {
+        "command": "bugbuddy.reset",
+        "title": "BugBuddy: Reset Buddy"
+      }
+    ]
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run build",
+    "build": "node esbuild.config.mjs",
+    "watch": "node esbuild.config.mjs --watch",
+    "typecheck": "tsc --noEmit",
+    "package": "vsce package"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/three": "^0.172.0",
+    "@types/vscode": "^1.85.0",
+    "@vscode/vsce": "^4.1.1",
+    "esbuild": "^0.25.0",
+    "typescript": "^5.7.0"
+  },
+  "dependencies": {
+    "@dimforge/rapier3d-compat": "^0.14.0",
+    "three": "^0.172.0"
+  }
+}
